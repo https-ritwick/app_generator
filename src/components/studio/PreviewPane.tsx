@@ -8,6 +8,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { AppBlueprint, GeneratedFile } from '@/lib/types';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import { cn } from '@/lib/utils';
 
 interface PreviewPaneProps {
   blueprint: AppBlueprint | null;
@@ -73,7 +74,6 @@ export const PreviewPane: React.FC<PreviewPaneProps> = ({ blueprint, files, isGe
                 "h-full mx-auto transition-all duration-500 rounded-xl border-4 border-muted/50 bg-white overflow-hidden shadow-2xl relative",
                 view === 'desktop' ? 'w-full' : 'max-w-[375px]'
               )}>
-                {/* Mock rendered content based on blueprint */}
                 <div className="flex flex-col h-full bg-[#f8fafc] text-slate-900 font-sans overflow-y-auto">
                   <header className="p-4 border-b border-slate-200 bg-white flex justify-between items-center sticky top-0">
                     <div className="font-bold text-lg text-primary">GeneratedApp</div>
@@ -138,7 +138,7 @@ export const PreviewPane: React.FC<PreviewPaneProps> = ({ blueprint, files, isGe
                   <Card className="bg-card/40 border-border">
                     <CardContent className="pt-6 space-y-4">
                       <h3 className="text-sm font-bold flex items-center gap-2 text-accent">
-                        <LayoutPanelLeft size={16} /> Sitemap
+                        <Layout size={16} /> Sitemap
                       </h3>
                       <div className="space-y-3">
                         {blueprint.pages.map((p, i) => (
@@ -203,7 +203,7 @@ export const PreviewPane: React.FC<PreviewPaneProps> = ({ blueprint, files, isGe
                     </div>
                   ) : (
                     <div className="h-full flex flex-col items-center justify-center py-20 opacity-30 text-center">
-                      <Code2 size={32} />
+                      <FileCode2 size={32} />
                       <p className="mt-2">Code generation in progress or idle...</p>
                     </div>
                   )}
