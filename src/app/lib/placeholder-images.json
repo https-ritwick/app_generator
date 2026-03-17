@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "app-preview-hero",
+      "description": "Abstract futuristic app interface",
+      "imageUrl": "https://picsum.photos/seed/app1/800/600",
+      "imageHint": "futuristic interface"
+    },
+    {
+      "id": "tech-stack-visual",
+      "description": "Modern technology stack icons",
+      "imageUrl": "https://picsum.photos/seed/tech/400/300",
+      "imageHint": "technology abstract"
+    }
+  ]
+}
